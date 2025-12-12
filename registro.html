@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRAR SUPERHEROE</title>
+</head>
+
+<header> <h1>Superhéroes de Marvel</h1>
+    <nav>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="heroes.html">Listado de Superhéroes</a></li>
+        <li><a href="registro.html">Registrar Superhéroe</a></li>
+        </ul>
+    </nav>
+</header>
+
+<body>
+
+<br><br><br>
+<h1>Formulario de Registro</h1>
+    
+        <fieldset>
+        <legend>Datos del Superhéroe</legend> 
+    <form class="login-container_2" action="registrocorrecto.html" method="post" >
+    
+        <label for="name">Nombre:</label>
+        <input type="text" id="name" name="name">
+        <br>
+        <label for="select">Selecciona los Poderes</label>
+        <select name="" id="select" value="selecciona un poder">
+            <option value="default">-Selecciona un Poder-</option>
+            <option value="Vuelo">Vuelo</option>
+            <option value="Super Fuerza">Super Fuerza</option>
+            <option value="Invisibilidad">Invisibilidad</option>
+            <option value="Telepatia">Telepatia</option>
+            <option value="Velocidad Sobrehumana">Velocidad Sobrehumana</option>
+            <option value="Control de Elementos">Control de Elementos</option>
+            <option value="Regeneración">Regeneración</option>
+        </select>
+
+        
+       
+            <br> <br>
+            <label for="genero">Género:</label>
+            <input type="radio" name="masculino" id="masculino">
+            <label for="masculino" value="genero">Masculino</label>
+
+            <input type="radio" name="genero" id="femenino">
+            <label for="femenino" value="genero">Femenino</label>
+        <br><br>
+            <label for="checkbox">Habilidades Especiales:</label>
+        <input type="checkbox" name="vuelo" id="vuelo">
+            <label for="vuelo">Vuelo</label>
+        <input type="checkbox" name="Superfuerza" id="superfuerza">
+            <label for="superfuerza">Superfuerza</label>
+        <input type="checkbox" name="Invisibilidad" id="invisibilidad">
+            <label for="invisibilidad">Invisibilidad</label>
+        <br><br>
+        <label for="file">Subir Imagen:</label>
+        <input type="file" name="file" id="file">
+        <br><br>
+            <label for="areatext">Descripción Detallada:</label>
+        <textarea name="areatext" id="areatext" rows="5"></textarea>
+        <br> <br>
+        <input type="submit" value="Registrar Superhéroe" >
+        </form>
+   </fieldset>
+    
+</body>
+
+<footer class="abajo">
+     <h3><strong>Módulo de Lenguaje de Marcas</strong></h3> 
+         
+    <h4><strong>Profesora: Marta López Martos</strong></h4>
+    
+    <h4><strong>Alumno: Pablo Antonio Oliveros Pimienta</strong></h4>
+</footer>
+
+
+</html>
